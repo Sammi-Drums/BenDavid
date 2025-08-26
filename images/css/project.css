@@ -1,0 +1,97 @@
+ 
+
+nav{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	background-color:rgb(51, 15, 255);
+	color: white;
+}
+.logo{
+	display: flex;
+	align-items: center;
+	text-decoration: none;
+}
+.nav-menu ul{
+	border:  blue;
+	display: flex;
+	list-style: none;
+	color: white;
+   margin: 8px;
+}
+.nav-menu ul li{
+	margin: 10px;
+}
+.nav-menu ul li a{
+	
+	color: white;
+	text-decoration: none;
+	font-style: italic;
+	font-family: 'Gill sans','Gill sans MT', Calibri,'Trebuchest MS', sans-serif;
+}
+.form-file{
+	display: flex;
+	align-items: center;
+	background-image: url(../images/backgroundimage/IMG_20231224_082956_845.jpg);	
+}
+.form-container p{
+	font-style: italic;
+	font-family: 'Gill sans','Gill sans MT', Calibri,'Trebuchest MS', sans-serif;
+	font-size: 15px;
+}
+.form-image2 p{
+	font-style: italic;
+	font-family: 'Gill sans','Gill sans MT', Calibri,'Trebuchest MS', sans-serif;
+	font-size: 15px;
+}
+.form-img{
+    border-radius: 100px;
+}
+footer{
+    display: flex;
+    background-color:black ;
+    text-align: center;
+    justify-content: space-between;
+	color: white;
+}
+.hero-boxes{
+	display: flex;
+	border: 1px solid black;
+	border-radius: 5px;
+	padding: 20px;
+	justify-content: space-between;
+	background-image: url(../images/imagfgjgyie.jfif);
+	background-color:blue;
+}
+.hero-box-two{
+		display: flex;
+	border-radius: 15px;
+	width:13%;
+	height:70px;
+	border: 1px solid black;
+	padding: 25px;
+	align-items: center;
+	background-color: white;
+}
+.hero-box-three{
+		display: flex;
+	border-radius: 15px;
+	width:13%;
+	height:70px;
+	border: 1px solid black;
+	padding: 25px;
+	align-items: center;
+	background-color: white;
+}
+.hero-box-four{
+		display: flex;
+	border-radius: 15px;
+	width:13%;
+	height:70px;
+	border: 1px solid black;
+	padding: 25px;
+	align-items: center;
+	background-color: white;
+}
+
+
